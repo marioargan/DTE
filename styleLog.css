@@ -1,0 +1,227 @@
+/* Estilos generales */
+body
+{
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+/*-------------------------------------------------------------------------*/
+/* Encabezado */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+/*-------------------------------------------------------------------------*/
+/* Logo y título */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    height: 60px;  
+    width: auto;
+    border-radius: 50%;
+}
+.logo h1 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+/*-------------------------------------------------------------------------*/
+/* Navegación - botones */
+nav .btn {
+    background-color: #ffffff;
+    border: 2px solid #000;
+    border-radius: 20px;
+    padding: 8px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+nav .btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+/*Boton Login*/
+.button-primary
+{
+    color: black;
+
+    background-color: #ffffff;
+    border: 2px solid #000;
+    border-radius: 20px;
+    padding: 8px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.button-primary>a{
+    text-decoration: none;
+    color: inherit;
+}
+
+:hover.button-primary
+{
+    background-color: #000;
+    color: #fff;
+}
+/*-------------------------------------------------------------------------*/
+/* Contenido principal */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 70px);
+}
+.app-name {
+    background-color: #ffffff;
+    padding: 40px 80px;
+    border: 2px solid #000;
+    border-radius: 8px;
+}
+.app-name h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/*--------------------------------------------------------------------------------------*/
+/* Contenedor */
+.registro-container
+{
+    margin: auto;
+    margin-top: 20vh;
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.registro-container h1 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* Formularios */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    text-align: left;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+input {
+    padding: 10px;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+/* Link de contraseña */
+.forgot-password {
+    text-align: right;
+    font-size: 0.8rem;
+    color: #000;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Botones */
+button {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #000;
+    border-radius: 25px;
+    cursor: pointer;
+    background-color: #fff;
+    transition: background-color 0.3s;
+}
+
+.btn-google {
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.btn-inicio {
+    margin-top: 10px;
+}
+/*------------------------------------------------------------------------------------*/
+.cambio-contrasena-container {
+    margin: auto;
+    margin-top: 20vh;
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cambio-contrasena-container h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.cambio-contrasena-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cambio-contrasena-form input {
+    padding: 10px;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.cambio-contrasena-form input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.cambio-contrasena-form button {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #000;
+    border-radius: 25px;
+    cursor: pointer;
+    background-color: #fff;
+    transition: background-color 0.3s;
+}
+
+.cambio-contrasena-form button:hover {
+    background-color: #000;
+    color: #fff;
+}

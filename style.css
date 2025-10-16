@@ -174,3 +174,75 @@ button:hover {
 .btn-inicio {
     margin-top: 10px;
 }
+/*------------------------------------------------------------------------------------*/
+.cambio-contrasena-container {
+    margin: auto;
+    margin-top: 20vh;
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cambio-contrasena-container h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.cambio-contrasena-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cambio-contrasena-form input {
+    padding: 10px;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.cambio-contrasena-form input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.cambio-contrasena-form button {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #000;
+    border-radius: 25px;
+    cursor: pointer;
+    background-color: #fff;
+    transition: background-color 0.3s;
+}
+
+.cambio-contrasena-form button:hover {
+    background-color: #000;
+    color: #fff;
+}
+.btn-cambiar {
+    display: block;
+    padding: 10px;
+    font-size: 1rem;
+    text-align: center;
+    border: 2px solid #000;
+    border-radius: 25px;
+    background-color: #fff;
+    color: #000;
+    text-decoration: none;  /* 👈 Esto quita el subrayado */
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.btn-cambiar:hover {
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;  /* 👈 Por si acaso al hacer hover vuelve */
+    cursor: pointer;
+
+}
